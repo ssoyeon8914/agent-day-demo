@@ -1,4 +1,6 @@
 import { Badge } from '@repo/ui/badge';
+import { Button } from '@repo/ui/button';
+import { Link } from '@repo/ui/link';
 
 import { BatchList } from '@/components/batch-list';
 import { QualitySummary } from '@/components/quality-summary';
@@ -37,6 +39,7 @@ export default async function HomePage({ searchParams }: {
         <Badge variant="outline">제조 운영 · 품질 관리</Badge>
         <h1>생산 품질 대시보드</h1>
         <p className="text-sm text-muted-foreground">생산 품질을 살피고, 위험 배치에 시정조치를 남기세요.</p>
+        <Button asChild size="sm" variant="outline"><Link href="/supplier-scorecard">공급사 품질·납기 스코어카드</Link></Button>
       </header>
       <QualitySummary metrics={metrics} issue={definitionIssue} />
       <BatchList data={batches} scope={scope} issue={issue ?? definitionIssue}

@@ -4,11 +4,11 @@
 
 ## 1. 준비
 
-- [ ] T001 Q-004 승인을 `docs/OPEN_QUESTIONS.md`에 기록하고 `specs/002-supplier-scorecard/spec.md` 상태를 갱신한다. 승인 전 앱 파일은 변경하지 않는다.
+- [X] T001 Q-004 승인을 `docs/OPEN_QUESTIONS.md`에 기록하고 `specs/002-supplier-scorecard/spec.md` 상태를 갱신한다. 승인 전 앱 파일은 변경하지 않는다.
 
 ## 2. 공통 기반
 
-- [ ] T002 `scripts/demo.sh`, `compose.yaml`, `db/init/002-load.sql`로 기존 mock과 적재 상태를 확인한다. 배치 3,240건과 기존 DB 볼륨을 유지한다.
+- [X] T002 `scripts/demo.sh`, `compose.yaml`, `db/init/002-load.sql`로 기존 mock과 적재 상태를 확인한다. 배치 3,240건과 기존 DB 볼륨을 유지한다.
 
 ## 3. US1 — 우선 살필 항목 찾기 (P1)
 

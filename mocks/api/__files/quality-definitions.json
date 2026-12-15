@@ -1,0 +1,8 @@
+{
+  "batchRisk": { "field": "defect_rate", "op": "gte", "threshold": 3 },
+  "metrics": [
+    { "id": "average-defect-rate", "label": "배치 불량률 평균", "aggregation": "average", "field": "defect_rate", "unit": "개 / 1,000개", "warning": { "op": "gte", "threshold": 3 } },
+    { "id": "risky-batches", "label": "위험 배치 수", "aggregation": "count", "scope": "risky", "unit": "건", "warning": { "op": "gte", "threshold": 1 } },
+    { "id": "total-batches", "label": "총 배치 수", "aggregation": "count", "scope": "all", "unit": "건", "warning": null }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "request": { "method": "GET", "url": "/quality/definitions" },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "bodyFileName": "quality-definitions.json"
+  }
+}
